@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abanoub Sameh | Portfolio</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #0f172a;
+            color: white;
+        }
+
+        header {
+            background: #020617;
+            padding: 30px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            color: #38bdf8;
+        }
+
+        header p {
+            color: #94a3b8;
+        }
+
+        section {
+            padding: 30px;
+        }
+
+        h2 {
+            color: #38bdf8;
+            border-bottom: 2px solid #1e293b;
+            padding-bottom: 10px;
+        }
+
+        .card {
+            background: #1e293b;
+            padding: 15px;
+            margin: 10px 0;
+            border-radius: 10px;
+        }
+
+        .contact a {
+            color: #38bdf8;
+            text-decoration: none;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 10px;
+            padding: 10px 15px;
+            background: #38bdf8;
+            color: black;
+            border-radius: 5px;
+            text-decoration: none;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Abanoub Sameh</h1>
+    <p>Cybersecurity Student | Network Security | SOC Enthusiast</p>
+</header>
+
+<section>
+    <h2>About Me</h2>
+    <p>
+        I am a Computer Science student specializing in Cybersecurity and Network Analysis.
+        I have hands-on experience using tools like Kali Linux, Snort, and Wireshark.
+        I am passionate about penetration testing, intrusion detection, and analyzing network traffic.
+    </p>
+</section>
+
+<section>
+    <h2>Skills</h2>
+
+    <div class="card">Penetration Testing (DVWA)</div>
+    <div class="card">Snort IDS Configuration</div>
+    <div class="card">Wireshark Traffic Analysis</div>
+    <div class="card">Nmap & Network Scanning</div>
+    <div class="card">Hydra (Brute-force testing)</div>
+    <div class="card">Basic Python & Bash Scripting</div>
+
+</section>
+
+<section>
+    <h2>Projects</h2>
+
+    <div class="card">
+        <b>Network Traffic Analysis & IDS</b><br><br>
+        Built a full intrusion detection system using Snort.<br>
+        Detected ICMP attacks, port scanning (Nmap), and HTTP requests.<br>
+        Created custom Snort rules and alerts.<br>
+        Used Wireshark for packet analysis.
+    </div>
+
+    <div class="card">
+        <b>Web Vulnerability Testing (DVWA)</b><br><br>
+        Tested SQL Injection, XSS, and Brute-force attacks.<br>
+        Used Kali Linux tools to identify and exploit vulnerabilities.
+    </div>
+
+</section>
+
+<section class="contact">
+    <h2>Contact</h2>
+
+    <p>Email: abanoub20040316@email.com</p>
+    <p>GitHub: <a href="https://github.com/yourusername" target="_blank">github.com/yourusername</a></p>
+
+</section>
+
+</body>
+</html>
